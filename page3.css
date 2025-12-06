@@ -1,0 +1,230 @@
+/* ------------------ BASE ------------------ */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+.site-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+}
+
+/* ------------------ CONTACT SECTION ------------------ */
+.contact-section {
+    padding: 60px 80px;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.contact-wrapper {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Flex container for left-right columns */
+.contact-content {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* Left column: Contact details */
+.contact-left {
+    flex: 1;
+}
+
+.contact-left h1 {
+    font-size: 48px;
+    color: #00d4ff;
+    text-shadow: 0 0 15px #00d4ff;
+    margin-bottom: 20px;
+}
+
+.contact-sub {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contact-info-box {
+    background: #111;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,212,255,0.3);
+}
+
+.contact-item {
+    margin-bottom: 20px;
+}
+
+.contact-item h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #00d4ff;
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+.contact-item p {
+    font-size: 18px;
+    margin: 5px 0 0;
+}
+
+.contact-link {
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-link:hover {
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+/* Right column: Map */
+.contact-right {
+    flex: 1;
+}
+
+.map-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #00d4ff;
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+.map-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0,212,255,0.5);
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 900px) {
+    .contact-content {
+        flex-direction: column;
+    }
+
+    .contact-left, .contact-right {
+        width: 100%;
+    }
+
+    .contact-left {
+        margin-bottom: 30px;
+    }
+}
+
+/* Header */
+
+.yt-header {
+    width: 100%;
+    padding-bottom: 10px 40px;
+    padding-top: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: gray;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    margin-left: 10px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0px 0px 30px white;
+    text-transform: uppercase;
+    color: black;
+    -webkit-background-clip: text;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 0%;
+}
+
+.nav-links li a {
+    display: inline-block;
+    margin-right: 100px;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #e6e6e6;
+    transition: 0.3s ease;
+    position: relative;
+    border-radius: 8px;
+
+    transition: all 1s;
+}
+
+.nav-links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, black, white, gray);
+    transition: 0.3s ease;
+    border-radius: 2px;
+}
+
+.nav-links li a:hover {
+    color: #000;
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+}
+
+.nav-links li a.active {
+    color: #000;
+    text-shadow: 0px 0px 20px white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.nav-links li a.active::after {
+    width: 100%;
+}
+
+/* Footer */
+
+
+.yt-footer {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.yt-footer .footer-content p {
+    margin: 0;
+    font-size: 16px;
+    opacity: 0.8;
+}
